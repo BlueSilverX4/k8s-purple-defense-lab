@@ -1,0 +1,25 @@
+# Logs and raw captures
+*.log
+*.out
+*.tmp
+*.bak
+*.swp
+*~
+
+# Accidental Kubernetes / credential artifacts
+kubeconfig*
+*.kubeconfig
+*.key
+*.pem
+*.crt
+*secret*.yaml
+*secrets*.yaml
+.env
+.env.*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/

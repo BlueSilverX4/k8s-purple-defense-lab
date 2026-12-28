@@ -1,0 +1,3 @@
+NAMESPACE     NAME                       READY   STATUS    RESTARTS        AGE
+default       secure-sentinel-pod        1/1     Running   0               38m
+kube-system   coredns-577d995dff-m8fqd   0/1     Running   135 (16h ago)   6d8h
